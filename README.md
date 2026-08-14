@@ -51,7 +51,6 @@ I believe in learning by building and aim to create practical, technology-driven
 - 💼 Internship Opportunities
 - 🤖 AI/ML Projects
 - 💻 Software Development Opportunities
-- 🤝 Open-Source Collaboration
 - 🚀 Learning and Building New Technologies
 
 ---
@@ -88,7 +87,7 @@ I believe in learning by building and aim to create practical, technology-driven
 ## 🚀 Featured Projects
 
 <details>
-<summary><b>🥐 Bakery Website</b></summary>
+<summary><b> Bakery Website</b></summary>
 
 ### Project Overview
 
@@ -114,7 +113,7 @@ A responsive bakery website designed to provide an attractive and user-friendly 
 </details>
 
 <details>
-<summary><b>🌱 Plant Disease Detection</b></summary>
+<summary><b> Plant Disease Detection</b></summary>
 
 ### Project Overview
 
@@ -141,7 +140,7 @@ An AI/ML-focused project aimed at detecting plant diseases using machine learnin
 
 ---
 
-## 💼 Experience
+
 
 ### 🎓 Computer Science & Engineering Student
 
@@ -179,4 +178,4 @@ Open To:
   - Internships
   - AI/ML Opportunities
   - Software Development Opportunities
-  - Open Source Collaboration
+  
